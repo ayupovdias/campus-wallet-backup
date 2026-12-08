@@ -1,0 +1,16 @@
+Student name / student ID: Dias Aiupov / S23069825
+RUN_ID: CWFB-AIUPOV-DIAS-RUN01
+Git repository: https://github.com/ayupovdias/campus-wallet-backup
+Final commit hash: d0dafd7
+Endterm tag: endterm
+Host machine (OS, CPU, RAM): Windows, Acer laptop, amd ryzen 5 6600h 6 cores, 16gb
+Docker / Docker Compose version:  Docker version 28.5.1, Docker Compose version v2.40.0-desktop.1
+MinIO endpoint (local run): http://localhost:9000
+S3 bucket name: campus-wallet-aiupov-dias-run01
+Test start/end time with timezone: 2026-12-08 (UTC+05:00)
+Integration test result: test_upload_backup_loss_and_restore - 1 passed, 2 warnings, 3.74 s
+Worker-recovery test result: N/A (final project)
+DB-node failure test result: N/A (final project)
+Load-test result summary: N/A (final project)
+Known limitations: backup on the same bucket and disk; single DB node; non-atomic MinIO and DB writes
+Local deployment record: N/A (final project, B8)
